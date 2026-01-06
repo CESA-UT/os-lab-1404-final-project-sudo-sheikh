@@ -1,0 +1,65 @@
+.TH SYS-HEALTH-CHECK 1 "January 2026" "1.0.0" "System Health Check Manual"
+.SH NAME
+sys-health-check \- Interactive System Health Dashboard
+.SH SYNOPSIS
+.B sys-health-check
+.SH DESCRIPTION
+.B sys-health-check
+is a real-time, interactive, cyberpunk-style TUI (Text User Interface) dashboard
+for monitoring system health. It provides visual displays for CPU load, memory usage,
+disk space, and network/uptime information using ASCII box-drawing characters and
+color-coded status indicators.
+.PP
+The dashboard automatically refreshes every second, providing live updates of system metrics.
+.SH FEATURES
+.TP
+.B CPU Load
+Displays load average (1m, 5m, 15m) with a visual progress bar.
+.TP
+.B Memory Usage
+Shows used/total memory with a visual bar. Color changes based on usage:
+.RS
+.IP \(bu 2
+Green: < 60% usage
+.IP \(bu 2
+Yellow: 60-80% usage
+.IP \(bu 2
+Red: > 80% usage
+.RE
+.TP
+.B Disk Usage
+Shows root (/) filesystem usage with a visual progress bar.
+.TP
+.B Network/Uptime
+Displays network interface, IP address, RX/TX statistics, and system uptime.
+.SH INTERACTIVE KEYS
+.TP
+.B q
+Quit the application cleanly.
+.TP
+.B r
+Force refresh the display immediately.
+.SH DEPENDENCIES
+This tool requires:
+.RS
+.IP \(bu 2
+bash
+.IP \(bu 2
+ncurses-bin (for tput)
+.IP \(bu 2
+procps (for system information)
+.IP \(bu 2
+coreutils
+.RE
+.SH FILES
+.TP
+.I /etc/sys-health-check.conf
+Configuration file for sys-health-check.
+.SH AUTHOR
+Sajjad <sajjad@example.com>
+.SH SEE ALSO
+.BR top (1),
+.BR htop (1),
+.BR free (1),
+.BR df (1),
+.BR uptime (1)

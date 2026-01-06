@@ -1,17 +1,16 @@
-Source: mytool
+Source: sys-health-check
 Section: utils
 Priority: optional
-Maintainer: Team Name <team-email@example.com>
+Maintainer: Sajjad <sajjad@example.com>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.6.2
 
-Package: mytool
+Package: sys-health-check
 Architecture: all
-Depends: ${misc:Depends}
-Description: Example Bash tool packaged into a .deb
- This package contains a Bash-based command-line tool template.
- Your team should replace the script in src/ with your own code.
+Depends: ${misc:Depends}, bash, ncurses-bin, procps, coreutils
+Description: Interactive System Health Dashboard
+ A TUI-based monitoring tool for CPU, RAM, and Disk.
  .
- CRITICAL: Change "mytool" to your actual project name throughout this file!
- Update the Maintainer field with your team information.
- Update the Description to describe what your tool actually does.
+ This package provides a real-time, interactive, cyberpunk-style
+ dashboard for monitoring system health including CPU load,
+ memory usage, disk space, and network/uptime information.
