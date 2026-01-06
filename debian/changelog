@@ -1,7 +1,8 @@
-mytool (1.0) unstable; urgency=medium
+sys-health-check (1.0.0) unstable; urgency=medium
 
   * Initial release.
-  * TODO: Your team should update this with your changes.
-  * IMPORTANT: Replace "mytool" with your actual project name!
+  * Interactive TUI-based system health monitoring dashboard.
+  * Features: CPU load, RAM usage, disk space, and uptime display.
+  * Cyberpunk-style ASCII interface with color-coded status indicators.
 
- -- Team Name <team-email@example.com>  Thu, 12 Dec 2025 12:00:00 +0000
+ -- Sajjad <sajjad@example.com>  Tue, 06 Jan 2026 12:00:00 +0000
